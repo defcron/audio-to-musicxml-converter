@@ -3,6 +3,8 @@
 
 Convert audio files to machine-readable musical notation with extensive transformation capabilities, DAW integration, and comprehensive analysis features.
 
+If the converter is useful in your workflow, you can [sponsor maintenance through GitHub Sponsors](https://github.com/sponsors/defcron).
+
 ## 🎵 Features Overview
 
 - **Multi-format Transcription**: MusicXML, MIDI, ABC notation, LilyPond, CSV
@@ -18,7 +20,7 @@ Convert audio files to machine-readable musical notation with extensive transfor
 ### Installation
 ```bash
 # Clone and install
-git clone [repository-url]
+git clone https://github.com/defcron/audio-to-musicxml-converter.git
 cd audio-to-musicxml-converter
 
 # One-command setup (Ubuntu/Debian)
