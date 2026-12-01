@@ -9,6 +9,8 @@ If the converter is useful in your workflow, you can [sponsor maintenance throug
 
 Use the [four-note WAV generator and reference score](https://gist.github.com/defcron/ccf7a5502d37e94dea6360f3f89f0af4) to try a small, synthetic transcription input with a known pitch sequence and tempo. For notation import and export checks, use the [ties and rests fixture](https://gist.github.com/defcron/d4918c6a62230183716769bdba5168f2) or the [nested triplets fixture](https://gist.github.com/defcron/f6ae58aa7a20d0c7cdf19708fd3ce4eb).
 
+For a quick check after exporting and re-importing a score, [compare two uncompressed partwise MusicXML files](https://release-data-qa.defcronyke.workers.dev/buy/compare_musicxml?sample=1). The page loads a sample pair and quotes 0.04 USDC on Base for a comparison.
+
 If you maintain a notation app or transcription API, you can [book a CAD $1,000 MusicXML QA review](https://extension-release-review.defcronyke.workers.dev/#musicxml-qa).
 
 ## 🎵 Features Overview
